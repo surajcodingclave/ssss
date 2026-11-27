@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Shivam Yadav | Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Shivam Yadav - Data Analyst at CodingClave with 6+ months experience. Specializing in Python, SQL, Power BI, Advanced Excel, and Business Intelligence." />
+  <meta name="keywords" content="Shivam Yadav, Data Analyst, CodingClave, BCA, SQL, Python, Power BI, Tableau, Excel, Data Analytics Portfolio" />
+  <meta name="author" content="Shivam Yadav" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/avatar.svg" />
+</head>
+<body>
+
+  <!-- Background Ambient Glows -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-box">SY</span>
+        <div class="logo-text">
+          <span class="name">Shivam Yadav</span>
+          <span class="tag">Data Analyst</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+          <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a></li>
+          <li><a href="#experience" class="nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+          <li><a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+          <li><a href="#projects" class="nav-link"><i class="fa-solid fa-chart-pie"></i> Projects</a></li>
+          <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right CTAs -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-outline btn-sm">Hire Me</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Left Content -->
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>Open to Data Analyst Roles & Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Shivam Yadav</span>
+          </h1>
+
+          <div class="typing-container">
+            <span class="static-prefix">I am a </span>
+            <span class="typed-text" id="typedText"></span>
+            <span class="cursor">&nbsp;</span>
+          </div>
+
+          <p class="hero-description">
+            A results-oriented <strong>Data Analyst</strong> currently working at <strong>CodingClave</strong> with 
+            around <strong>6 months of industry experience</strong>. Currently pursuing <strong>BCA</strong>, with a passion 
+            for turning raw data into meaningful business insights through <strong>SQL, Python, Power BI</strong>, and <strong>Advanced Excel</strong>.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-chart-column"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-solid fa-paper-plane"></i> Get in Touch
+            </a>
+            <button class="btn btn-glass" id="resumeBtn">
+              <i class="fa-solid fa-file-arrow-down"></i> Resume
+            </button>
+          </div>
+
+          <!-- Quick Contact Bar -->
+          <div class="hero-quick-contact">
+            <div class="contact-pill" onclick="copyToClipboard('shivamyadav0123457@gmail.com', 'Email copied to clipboard!')" title="Click to copy email">
+              <i class="fa-solid fa-envelope"></i>
+              <span>shivamyadav0123457@gmail.com</span>
+              <i class="fa-regular fa-copy copy-icon"></i>
+            </div>
+            <div class="contact-pill" onclick="copyToClipboard('6307577079', 'Phone number copied to clipboard!')" title="Click to copy phone">
+              <i class="fa-solid fa-phone"></i>
+              <span>+91 6307577079</span>
+              <i class="fa-regular fa-copy copy-icon"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Graphic / Dummy Image -->
+        <div class="hero-visual">
+          <div class="avatar-card-wrapper">
+            <div class="avatar-glow"></div>
+            <div class="avatar-frame">
+              <img src="assets/avatar.svg" alt="Shivam Yadav - Data Analyst" class="avatar-img" />
+            </div>
+
+            <!-- Floating Badges -->
+            <div class="floating-badge badge-exp">
+              <div class="badge-icon"><i class="fa-solid fa-briefcase"></i></div>
+              <div class="badge-info">
+                <span class="b-title">CodingClave</span>
+                <span class="b-sub">Data Analyst (6 Mos)</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-role">
+              <div class="badge-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="badge-info">
+                <span class="b-title">BCA Degree</span>
+                <span class="b-sub">Currently Pursuing</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-tech">
+              <div class="badge-icon"><i class="fa-solid fa-database"></i></div>
+              <div class="badge-info">
+                <span class="b-title">SQL & Python</span>
+                <span class="b-sub">EDA & Dashboarding</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Metrics / Stats Strip -->
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+          <div class="stat-text">
+            <h3 class="stat-number" data-target="6">0</h3>
+            <span class="stat-plus">+</span>
+            <p>Months Experience at CodingClave</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <div class="stat-text">
+            <h3 class="stat-number" data-target="15">0</h3>
+            <span class="stat-plus">+</span>
+            <p>BI Dashboards & Analytical Reports</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-folder-tree"></i></div>
+          <div class="stat-text">
+            <h3 class="stat-number" data-target="8">0</h3>
+            <span class="stat-plus">+</span>
+            <p>Data & SQL Query Projects</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="stat-text">
+            <h3 class="stat-number" data-target="100">0</h3>
+            <span class="stat-plus">%</span>
+            <p>Data Accuracy & Problem Solving</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag"><i class="fa-solid fa-user-tie"></i> Biography</span>
+          <h2 class="section-title">About <span class="gradient-text">Shivam Yadav</span></h2>
+          <div class="header-line"></div>
+          <p class="section-subtitle">
+            Bridging computer application theory with real-world corporate data analytics.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio-card">
+            <h3>Who I Am & What I Do</h3>
+            <p>
+              I am an enthusiastic and detail-driven <strong>Data Analyst</strong> based in India, currently working at 
+              <strong>CodingClave</strong>. Over the past <strong>6 months</strong>, I have engaged in extracting business-critical 
+              insights, writing structured SQL queries, cleaning messy datasets, and building visual dashboards that empower stakeholders 
+              to make confident, data-backed decisions.
+            </p>
+            <p>
+              Simultaneously, I am pursuing my <strong>Bachelor of Computer Applications (BCA)</strong>, which equips me with a strong 
+              theoretical foundation in computer science, database architectures (DBMS), programming paradigms, and quantitative problem solving.
+            </p>
+
+            <div class="about-highlights-grid">
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle"></i>
+                <div>
+                  <strong>Hands-on Analytical Experience</strong>
+                  <span>Working actively on live business analytics at CodingClave.</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle"></i>
+                <div>
+                  <strong>Strong Computational Base</strong>
+                  <span>BCA curriculum covering DBMS, Algorithms, and Statistics.</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle"></i>
+                <div>
+                  <strong>End-to-End Analytics Workflow</strong>
+                  <span>From raw data extraction and ETL to storytelling dashboards.</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle"></i>
+                <div>
+                  <strong>Agile & Growth-Minded</strong>
+                  <span>Committed to continuous learning and adopting modern AI/analytics tools.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="personal-info-row">
+              <div class="info-cell">
+                <span class="label">Name:</span>
+                <span class="val">Shivam Yadav</span>
+              </div>
+              <div class="info-cell">
+                <span class="label">Current Role:</span>
+                <span class="val">Data Analyst @ CodingClave</span>
+              </div>
+              <div class="info-cell">
+                <span class="label">Experience:</span>
+                <span class="val">~6 Months</span>
+              </div>
+              <div class="info-cell">
+                <span class="label">Education:</span>
+                <span class="val">BCA (Pursuing)</span>
+              </div>
+              <div class="info-cell">
+                <span class="label">Email:</span>
+                <span class="val"><a href="mailto:shivamyadav0123457@gmail.com">shivamyadav0123457@gmail.com</a></span>
+              </div>
+              <div class="info-cell">
+                <span class="label">Mobile:</span>
+                <span class="val"><a href="tel:6307577079">+91 6307577079</a></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-filter"></i></div>
+              <div class="pillar-content">
+                <h4>Data Cleaning & ETL</h4>
+                <p>Handling missing values, duplicate records, outliers, and data transformations using Python & SQL.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+              <div class="pillar-content">
+                <h4>Exploratory Data Analysis (EDA)</h4>
+                <p>Discovering underlying patterns, correlations, and business anomalies with statistical techniques.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-chart-pie"></i></div>
+              <div class="pillar-content">
+                <h4>Interactive Dashboarding</h4>
+                <p>Crafting intuitive visuals and executive KPI scorecards in Power BI, Tableau, and Excel.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-lightbulb"></i></div>
+              <div class="pillar-content">
+                <h4>Business Intelligence</h4>
+                <p>Translating complex metrics into plain business language to optimize revenue and efficiency.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag"><i class="fa-solid fa-layer-group"></i> My Toolkit</span>
+          <h2 class="section-title">Technical & Analytical <span class="gradient-text">Skills</span></h2>
+          <div class="header-line"></div>
+          <p class="section-subtitle">
+            Curated toolkit built for modern Data Analysis, Business Intelligence, and Database Querying.
+          </p>
+        </div>
+
+        <div class="skills-categories-grid">
+          <!-- Category 1: Languages & Querying -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <div class="cat-icon"><i class="fa-brands fa-python"></i></div>
+              <div>
+                <h3>Programming & Databases</h3>
+                <p>Core data extraction and scripting</p>
+              </div>
+            </div>
+            <div class="skill-tags-list">
+              <div class="skill-badge">
+                <i class="fa-brands fa-python text-python"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Python</span>
+                  <span class="s-level">Proficient</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-database text-sql"></i>
+                <div class="skill-detail">
+                  <span class="s-name">SQL (MySQL / PostgreSQL)</span>
+                  <span class="s-level">Advanced Queries</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-diagram-project text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Joins, CTEs & Subqueries</span>
+                  <span class="s-level">Core Competency</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-table text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Window Functions & Aggregations</span>
+                  <span class="s-level">Intermediate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Data Libraries & Manipulation -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <div class="cat-icon"><i class="fa-solid fa-brain"></i></div>
+              <div>
+                <h3>Data Analysis Libraries</h3>
+                <p>Data wrangling & statistical modeling</p>
+              </div>
+            </div>
+            <div class="skill-tags-list">
+              <div class="skill-badge">
+                <i class="fa-solid fa-cubes text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Pandas</span>
+                  <span class="s-level">DataFrames & Wrangling</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-calculator text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">NumPy</span>
+                  <span class="s-level">Numerical Computing</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-chart-line text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Matplotlib & Seaborn</span>
+                  <span class="s-level">Data Visualization</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-broom text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Data Cleaning & Imputation</span>
+                  <span class="s-level">High Quality</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: BI & Visualization Tools -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <div class="cat-icon"><i class="fa-solid fa-chart-simple"></i></div>
+              <div>
+                <h3>BI & Reporting Tools</h3>
+                <p>Visual reporting & interactive analytics</p>
+              </div>
+            </div>
+            <div class="skill-tags-list">
+              <div class="skill-badge">
+                <i class="fa-solid fa-chart-bar text-pbi"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Microsoft Power BI</span>
+                  <span class="s-level">DAX & Modeling</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-file-excel text-excel"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Advanced MS Excel</span>
+                  <span class="s-level">XLOOKUP, Pivot, Power Query</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-chart-area text-tableau"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Tableau</span>
+                  <span class="s-level">Interactive Dashboards</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-gauge-high text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">KPI & Metrics Scorecards</span>
+                  <span class="s-level">Business Focus</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Analytical Foundations & Soft Skills -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <div class="cat-icon"><i class="fa-solid fa-gears"></i></div>
+              <div>
+                <h3>Analytics Competencies</h3>
+                <p>Methodologies & workflow tools</p>
+              </div>
+            </div>
+            <div class="skill-tags-list">
+              <div class="skill-badge">
+                <i class="fa-solid fa-magnifying-glass text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Exploratory Data Analysis (EDA)</span>
+                  <span class="s-level">Pattern Discovery</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-chart-pie text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Statistical Analysis</span>
+                  <span class="s-level">Descriptive & Inferential</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-brands fa-git-alt text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Git & GitHub</span>
+                  <span class="s-level">Version Control</span>
+                </div>
+              </div>
+              <div class="skill-badge">
+                <i class="fa-solid fa-comments text-accent"></i>
+                <div class="skill-detail">
+                  <span class="s-name">Data Storytelling & Reporting</span>
+                  <span class="s-level">Cross-team Communication</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Skill Meter Bars -->
+        <div class="skill-meters-container">
+          <h3 class="meters-title"><i class="fa-solid fa-chart-column"></i> Proficiency Overview</h3>
+          <div class="meters-grid">
+            <div class="meter-box">
+              <div class="meter-labels">
+                <span>SQL (Querying, Joins, Aggregation)</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="meter-box">
+              <div class="meter-labels">
+                <span>Python (Pandas, NumPy, EDA)</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+            </div>
+
+            <div class="meter-box">
+              <div class="meter-labels">
+                <span>Microsoft Power BI & DAX</span>
+                <span>82%</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width: 82%;"></div></div>
+            </div>
+
+            <div class="meter-box">
+              <div class="meter-labels">
+                <span>Advanced Excel (VLOOKUP, Pivots, Power Query)</span>
+                <span>88%</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag"><i class="fa-solid fa-business-time"></i> Career Track</span>
+          <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+          <div class="header-line"></div>
+          <p class="section-subtitle">
+            Hands-on corporate experience delivering analytical solutions and actionable reports.
+          </p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-item active">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="card-top">
+                <div>
+                  <span class="role-badge">Current Role</span>
+                  <h3 class="exp-role">Data Analyst</h3>
+                  <h4 class="exp-company"><i class="fa-solid fa-building"></i> CodingClave</h4>
+                </div>
+                <div class="exp-duration">
+                  <span class="date-pill"><i class="fa-regular fa-clock"></i> ~6 Months (Present)</span>
+                  <span class="location-pill"><i class="fa-solid fa-location-dot"></i> India</span>
+                </div>
+              </div>
+
+              <div class="card-body">
+                <p class="role-summary">
+                  Serving as a core Data Analyst at CodingClave, directly responsible for processing, transforming, 
+                  and analyzing datasets to uncover operational patterns and present business intelligence to leaders.
+                </p>
+
+                <ul class="exp-bullets">
+                  <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span><strong>Data Pipeline & ETL:</strong> Extracted, cleaned, and transformed structured data from multiple sources, handling null values and anomalies to maintain high data reliability.</span>
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span><strong>SQL Database Queries:</strong> Formulated complex SQL queries (multi-table joins, subqueries, group by aggregations) to extract key business metrics and cohort trends.</span>
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span><strong>Power BI & Excel Dashboards:</strong> Designed dynamic interactive dashboards with drill-through filters and DAX measures to track KPIs, client performance, and conversion metrics.</span>
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span><strong>Exploratory Data Analysis:</strong> Leveraged Python (Pandas, NumPy, Matplotlib) for deep-dive exploratory analysis to isolate bottlenecks and growth opportunities.</span>
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span><strong>Cross-functional Reporting:</strong> Synthesized complex statistical outputs into actionable executive reports for management and non-technical stakeholders.</span>
+                  </li>
+                </ul>
+
+                <div class="exp-tech-tags">
+                  <span class="tech-tag">SQL</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Power BI</span>
+                  <span class="tech-tag">Advanced Excel</span>
+                  <span class="tech-tag">Data Cleaning</span>
+                  <span class="tech-tag">KPI Reporting</span>
+                  <span class="tech-tag">DAX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag"><i class="fa-solid fa-user-graduate"></i> Academic Background</span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+          <div class="header-line"></div>
+          <p class="section-subtitle">
+            Solid foundation in Computer Science, Database Architecture, and Applied Analytics.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <div class="education-card primary-card">
+            <div class="edu-badge"><i class="fa-solid fa-spinner fa-spin-pulse"></i> Currently Pursuing</div>
+            <div class="edu-header">
+              <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div>
+                <h3 class="edu-degree">Bachelor of Computer Applications (BCA)</h3>
+                <h4 class="edu-institution">Undergraduate Degree Program</h4>
+              </div>
+            </div>
+
+            <p class="edu-desc">
+              Rigorous curriculum emphasizing computer science fundamentals, algorithm design, software development, 
+              and relational database management systems. Applying academic computer science principles directly into 
+              real-world analytics workflows.
+            </p>
+
+            <div class="coursework-box">
+              <h5><i class="fa-solid fa-book-open"></i> Relevant Coursework & Focus Areas:</h5>
+              <div class="course-tags">
+                <span class="c-tag">Database Management Systems (DBMS)</span>
+                <span class="c-tag">Python & Object Oriented Programming</span>
+                <span class="c-tag">Data Structures & Algorithms</span>
+                <span class="c-tag">Computer Mathematics & Statistics</span>
+                <span class="c-tag">Computer Networks & Architecture</span>
+                <span class="c-tag">Web Technologies & Scripting</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="education-card secondary-card">
+            <div class="edu-badge"><i class="fa-solid fa-certificate"></i> Practical Learning</div>
+            <div class="edu-header">
+              <div class="edu-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <div>
+                <h3 class="edu-degree">Applied Data Analytics & BI</h3>
+                <h4 class="edu-institution">Continuous Professional Upskilling</h4>
+              </div>
+            </div>
+
+            <p class="edu-desc">
+              Dedicated self-driven specialization in industry-standard analytics tools, business metrics analysis, 
+              SQL query optimization, and Power BI interactive dashboard architecture.
+            </p>
+
+            <div class="coursework-box">
+              <h5><i class="fa-solid fa-check-double"></i> Practical Knowledge Gained:</h5>
+              <div class="course-tags">
+                <span class="c-tag">Data Cleaning & Transformation</span>
+                <span class="c-tag">Advanced SQL Joins & CTEs</span>
+                <span class="c-tag">Power BI DAX Expressions</span>
+                <span class="c-tag">Excel Power Query & Pivot Tables</span>
+                <span class="c-tag">Business Storytelling & Visuals</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag"><i class="fa-solid fa-diagram-project"></i> Portfolio Showcase</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <div class="header-line"></div>
+          <p class="section-subtitle">
+            Real-world sample projects demonstrating end-to-end data analysis, visualization, and SQL capabilities.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="powerbi">Power BI</button>
+          <button class="filter-btn" data-filter="python">Python & EDA</button>
+          <button class="filter-btn" data-filter="sql">SQL Analytics</button>
+          <button class="filter-btn" data-filter="excel">Advanced Excel</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card" data-category="powerbi excel">
+            <div class="project-visual p-grad-1">
+              <div class="project-icon-badge"><i class="fa-solid fa-chart-column"></i></div>
+              <div class="project-preview-mockup">
+                <div class="mock-bar b1"></div>
+                <div class="mock-bar b2"></div>
+                <div class="mock-bar b3"></div>
+                <div class="mock-bar b4"></div>
+                <div class="mock-line"></div>
+              </div>
+              <span class="category-pill">Power BI & Excel</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Sales & Revenue Performance Intelligence Dashboard</h3>
+              <p class="project-desc">
+                An executive dashboard tracking total revenue, regional sales distribution, top-performing product categories, 
+                and year-over-year (YoY) profit margins. Implemented dynamic DAX measures for interactive time-series slicing.
+              </p>
+              <div class="project-tech">
+                <span>Power BI</span>
+                <span>DAX</span>
+                <span>Excel</span>
+                <span>Data Modeling</span>
+              </div>
+              <div class="project-footer">
+                <a href="#contact" class="btn btn-sm btn-outline">Inquire Details</a>
+                <span class="demo-tag"><i class="fa-solid fa-check"></i> Corporate Standard</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" data-category="python">
+            <div class="project-visual p-grad-2">
+              <div class="project-icon-badge"><i class="fa-brands fa-python"></i></div>
+              <div class="project-preview-mockup">
+                <div class="mock-scatter s1"></div>
+                <div class="mock-scatter s2"></div>
+                <div class="mock-scatter s3"></div>
+                <div class="mock-scatter s4"></div>
+              </div>
+              <span class="category-pill">Python & Pandas</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Customer Churn & Retention Exploratory Analysis</h3>
+              <p class="project-desc">
+                Conducted deep-dive EDA on 10,000+ customer records to pinpoint leading indicators of churn. 
+                Performed feature scaling, missing value imputation, correlation heatmaps, and tenure segmentation with Seaborn.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Seaborn</span>
+                <span>EDA</span>
+              </div>
+              <div class="project-footer">
+                <a href="#contact" class="btn btn-sm btn-outline">Inquire Details</a>
+                <span class="demo-tag"><i class="fa-solid fa-check"></i> EDA Insight</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" data-category="sql">
+            <div class="project-visual p-grad-3">
+              <div class="project-icon-badge"><i class="fa-solid fa-database"></i></div>
+              <div class="project-preview-mockup">
+                <div class="mock-query q1"></div>
+                <div class="mock-query q2"></div>
+                <div class="mock-query q3"></div>
+              </div>
+              <span class="category-pill">SQL & MySQL</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">E-Commerce Relational Database & Order Analytics</h3>
+              <p class="project-desc">
+                Constructed multi-table relational queries on orders, customers, and inventory data. 
+                Utilized Common Table Expressions (CTEs), window functions (ROW_NUMBER, DENSE_RANK), and complex joins to assess repeat purchase frequency.
+              </p>
+              <div class="project-tech">
+                <span>SQL</span>
+                <span>MySQL</span>
+                <span>Window Functions</span>
+                <span>CTEs & Joins</span>
+              </div>
+              <div class="project-footer">
+                <a href="#contact" class="btn btn-sm btn-outline">Inquire Details</a>
+                <span class="demo-tag"><i class="fa-solid fa-check"></i> Advanced SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card" data-category="excel powerbi">
+            <div class="project-visual p-grad-4">
+              <div class="project-icon-badge"><i class="fa-solid fa-file-excel"></i></div>
+              <div class="project-preview-mockup">
+                <div class="mock-pie"></div>
+              </div>
+              <span class="category-pill">Advanced Excel</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Operational KPI Tracker & Automated Excel Report</h3>
+              <p class="project-desc">
+                Automated monthly reporting workflows utilizing Excel Power Query to ingest multiple CSVs, 
+                clean irregular schemas, and generate interactive pivot charts with dynamic slicers for quick team reviews.
+              </p>
+              <div class="project-tech">
+                <span>Advanced Excel</span>
+                <span>Power Query</span>
+                <span>Pivot Tables</span>
+                <span>KPI Tracking</span>
+              </div>
+              <div class="project-footer">
+                <a href="#contact" class="btn btn-sm btn-outline">Inquire Details</a>
+                <span class="demo-tag"><i class="fa-solid fa-check"></i> Workflow Automation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag"><i class="fa-solid fa-headset"></i> Let's Connect</span>
+          <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+          <div class="header-line"></div>
+          <p class="section-subtitle">
+            Interested in hiring me for a Data Analyst role, discussing project collaborations, or networking? Send a message!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards -->
+          <div class="contact-cards-col">
+            <!-- Email Card -->
+            <div class="contact-card">
+              <div class="c-card-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="c-card-info">
+                <span class="c-sub">Email Address</span>
+                <a href="mailto:shivamyadav0123457@gmail.com" class="c-main">shivamyadav0123457@gmail.com</a>
+              </div>
+              <button class="copy-btn" onclick="copyToClipboard('shivamyadav0123457@gmail.com', 'Email copied!')" title="Copy Email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Phone Card -->
+            <div class="contact-card">
+              <div class="c-card-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="c-card-info">
+                <span class="c-sub">Mobile Phone</span>
+                <a href="tel:6307577079" class="c-main">+91 6307577079</a>
+              </div>
+              <button class="copy-btn" onclick="copyToClipboard('6307577079', 'Phone number copied!')" title="Copy Phone Number">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Current Company Card -->
+            <div class="contact-card">
+              <div class="c-card-icon"><i class="fa-solid fa-briefcase"></i></div>
+              <div class="c-card-info">
+                <span class="c-sub">Current Workplace</span>
+                <span class="c-main">CodingClave (Data Analyst)</span>
+              </div>
+              <div class="status-indicator" title="Currently employed">
+                <span class="dot-online"></span>
+              </div>
+            </div>
+
+            <!-- Qualification Card -->
+            <div class="contact-card">
+              <div class="c-card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="c-card-info">
+                <span class="c-sub">Academic Pursuit</span>
+                <span class="c-main">Bachelor of Computer Applications (BCA)</span>
+              </div>
+            </div>
+
+            <!-- Fast Action Callouts -->
+            <div class="quick-action-box">
+              <h4>Direct Chat Options</h4>
+              <p>Prefer instant messaging? Reach out directly via WhatsApp or Phone call.</p>
+              <div class="action-buttons-row">
+                <a href="https://wa.me/916307577079" target="_blank" class="btn btn-whatsapp">
+                  <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+                <a href="tel:6307577079" class="btn btn-call">
+                  <i class="fa-solid fa-phone"></i> Direct Call
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-wrapper">
+            <form id="contactForm" class="contact-form">
+              <h3 class="form-title"><i class="fa-solid fa-paper-plane"></i> Send Me a Message</h3>
+              <p class="form-desc">Fill out the form below and I will get back to you promptly.</p>
+
+              <div class="form-group">
+                <label for="formName"><i class="fa-regular fa-user"></i> Your Name *</label>
+                <input type="text" id="formName" required placeholder="e.g. Rahul Sharma" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="formEmail"><i class="fa-regular fa-envelope"></i> Your Email *</label>
+                  <input type="email" id="formEmail" required placeholder="e.g. name@example.com" />
+                </div>
+                <div class="form-group">
+                  <label for="formPhone"><i class="fa-solid fa-mobile-screen"></i> Phone Number</label>
+                  <input type="tel" id="formPhone" placeholder="e.g. +91 9876543210" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="formSubject"><i class="fa-solid fa-tag"></i> Subject *</label>
+                <select id="formSubject" required>
+                  <option value="" disabled selected>Select an option...</option>
+                  <option value="Job Opportunity">Job / Career Opportunity</option>
+                  <option value="Data Analytics Freelance">Data Analytics Project</option>
+                  <option value="Networking / Mentorship">Networking / Discussion</option>
+                  <option value="Other">Other Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="formMessage"><i class="fa-regular fa-comment-dots"></i> Your Message *</label>
+                <textarea id="formMessage" rows="4" required placeholder="Share details about your requirements or opportunities..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-box">SY</span>
+        <div class="footer-info">
+          <h3>Shivam Yadav</h3>
+          <p>Data Analyst @ CodingClave | BCA Scholar | SQL & Python</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Shivam Yadav. All rights reserved. Designed for professional data analytics impact.</p>
+        <p class="contact-mini-bar">
+          <a href="mailto:shivamyadav0123457@gmail.com"><i class="fa-solid fa-envelope"></i> shivamyadav0123457@gmail.com</a>
+          <span>•</span>
+          <a href="tel:6307577079"><i class="fa-solid fa-phone"></i> +91 6307577079</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Scroll to top button -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
